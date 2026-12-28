@@ -1,0 +1,7 @@
+{
+  "description": "Optional example loan scenarios for demonstration.",
+  "scenarios": [
+    { "name": "Home loan example", "principal": 2500000, "annualRate": 8.5, "tenureMonths": 240, "fee": 25000 },
+    { "name": "Education loan example", "principal": 800000, "annualRate": 10, "tenureMonths": 60, "fee": 5000 }
+  ]
+}
